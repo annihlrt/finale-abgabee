@@ -1,0 +1,8 @@
+gurobipy
+python-dotenv
+networkx
+numpy
+pandas
+tqdm
+matplotlib
+scipy

@@ -1,0 +1,163 @@
+{
+  "timestamp": "20260329_210703",
+  "network": {
+    "n_nodes": 13879,
+    "n_edges": 33193,
+    "n_upgradeable_segments": 950,
+    "n_upgradeable_edges": 1685,
+    "total_upgradeable_length_km": 80.92566650569047,
+    "avg_upgradeable_edge_length_m": 85.40968308729474,
+    "avg_upgradeable_edge_cost_eur": 42704.84154364737,
+    "total_upgradeable_budget_eur": 40462833.252845235,
+    "source": {
+      "kind": "wuerzburg_real",
+      "source": "osmnx",
+      "nodes_path": "notebooks/data/processed/wue_full_nodes.csv",
+      "edges_path": "notebooks/data/processed/wue_full_edges.csv",
+      "n_nodes": 13879,
+      "n_edges": 33193,
+      "n_edges_before_filter": 33617,
+      "n_edges_after_filter": 33617,
+      "n_self_loops_dropped": 0,
+      "exclude_highway_types": [],
+      "cost_per_km_upgrade_eur": 500000.0,
+      "restrict_upgrades_to_arterials": true
+    }
+  },
+  "economic": {
+    "cost_per_km_upgrade_eur": 500000.0,
+    "restrict_upgrades_to_arterials": true
+  },
+  "budget_definition": {
+    "method": "manual_cli",
+    "budget_levels_eur_cli": "2000000",
+    "budgets_eur": [
+      0,
+      2000000
+    ],
+    "budgets_km": [
+      0.0,
+      4.0
+    ]
+  },
+  "od": {
+    "n_pairs": 50,
+    "demand_min": 5.0,
+    "demand_max": 30.0,
+    "seed": 42
+  },
+  "prefilter": {
+    "enabled": true,
+    "top_k": 150,
+    "min_flow": 0.0,
+    "n_candidates_before": 950,
+    "n_candidates_after": 150,
+    "top_preview": [
+      {
+        "segment": [
+          2384617971,
+          3281107705
+        ],
+        "score": 0.048306322192852746,
+        "flow": 63.81792296408533,
+        "cost": 1321.1091233421953
+      },
+      {
+        "segment": [
+          168547802,
+          544489724
+        ],
+        "score": 0.04254802782462538,
+        "flow": 75.74257354470897,
+        "cost": 1780.1664946000553
+      },
+      {
+        "segment": [
+          669635957,
+          4476041891
+        ],
+        "score": 0.03684370076489768,
+        "flow": 75.74257354470897,
+        "cost": 2055.780824733862
+      },
+      {
+        "segment": [
+          298904323,
+          8164556180
+        ],
+        "score": 0.02058743708297892,
+        "flow": 83.60212668043403,
+        "cost": 4060.832163977991
+      },
+      {
+        "segment": [
+          54140235,
+          54140260
+        ],
+        "score": 0.017909404385850293,
+        "flow": 13.506262912949797,
+        "cost": 754.1436120355129
+      },
+      {
+        "segment": [
+          835957850,
+          835957866
+        ],
+        "score": 0.017534800932736003,
+        "flow": 77.93872743833744,
+        "cost": 4444.802523696312
+      },
+      {
+        "segment": [
+          123507651,
+          3739050871
+        ],
+        "score": 0.016863875802461566,
+        "flow": 83.60212668043403,
+        "cost": 4957.4681205984025
+      },
+      {
+        "segment": [
+          116117923,
+          10176640303
+        ],
+        "score": 0.016567568860979088,
+        "flow": 28.93032680516953,
+        "cost": 1746.2022972669172
+      },
+      {
+        "segment": [
+          27423555,
+          27423561
+        ],
+        "score": 0.016310923618619917,
+        "flow": 52.98002699810798,
+        "cost": 3248.131634779286
+      },
+      {
+        "segment": [
+          835957866,
+          835957873
+        ],
+        "score": 0.01562562287671268,
+        "flow": 77.93872743833744,
+        "cost": 4987.879718669762
+      }
+    ]
+  },
+  "budgets": [
+    0,
+    2000000
+  ],
+  "params": {
+    "alpha": 1.0,
+    "beta": 1.0
+  },
+  "runtime_limit": {
+    "max_minutes": 90.0,
+    "timeout_reached": false,
+    "total_runtime_minutes": 21.249868635336558,
+    "budgets_completed": 2,
+    "budgets_total": 2
+  }
+}

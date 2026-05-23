@@ -1,0 +1,89 @@
+budget,solver,street_names,existing_bike_facility_status,n_segments,total_length_m,total_upgrade_cost_eur,highway_types
+500000,greedy,(unnamed),without_existing_facility,3,34.52943082544045,17264.715412720223,tertiary
+500000,greedy,Bahnhofstraße,without_existing_facility,4,105.05703696834121,52528.5184841706,tertiary
+500000,greedy,Ludwigstraße,without_existing_facility,3,130.03353362622053,65016.76681311026,tertiary
+500000,greedy,Mainkai,without_existing_facility,2,47.070164373699825,23535.08218684991,tertiary
+500000,greedy,Martin-Luther-Straße,without_existing_facility,2,79.05629860634974,39528.14930317487,secondary
+500000,greedy,Neubaustraße,without_existing_facility,5,83.16931751399964,41584.65875699982,tertiary
+500000,greedy,Pleichertorstraße,without_existing_facility,6,158.71816122391868,79359.08061195936,tertiary
+500000,greedy,Rennweg,without_existing_facility,1,30.517260001937927,15258.630000968964,tertiary
+500000,greedy,Rottendorfer Straße,without_existing_facility,4,54.42011824419859,27210.059122099294,tertiary
+500000,greedy,Semmelstraße,without_existing_facility,1,21.25395945945224,10626.97972972612,tertiary
+500000,greedy,Textorstraße,without_existing_facility,1,26.815261263260474,13407.630631630238,tertiary
+500000,greedy,Theaterstraße,without_existing_facility,7,202.0601417715086,101030.0708857543,tertiary
+500000,greedy,Zeller Straße,without_existing_facility,1,23.559473587068176,11779.736793534088,tertiary
+500000,local_search,(unnamed),without_existing_facility,3,34.52943082544045,17264.715412720223,tertiary
+500000,local_search,Bahnhofstraße,without_existing_facility,4,105.05703696834121,52528.5184841706,tertiary
+500000,local_search,Ludwigstraße,without_existing_facility,3,130.03353362622053,65016.76681311026,tertiary
+500000,local_search,Mainkai,without_existing_facility,2,47.070164373699825,23535.08218684991,tertiary
+500000,local_search,Martin-Luther-Straße,without_existing_facility,2,79.05629860634974,39528.14930317487,secondary
+500000,local_search,Neubaustraße,without_existing_facility,5,83.16931751399964,41584.65875699982,tertiary
+500000,local_search,Pleichertorstraße,without_existing_facility,6,158.71816122391868,79359.08061195936,tertiary
+500000,local_search,Rennweg,without_existing_facility,1,30.517260001937927,15258.630000968964,tertiary
+500000,local_search,Rottendorfer Straße,without_existing_facility,4,54.42011824419859,27210.059122099294,tertiary
+500000,local_search,Semmelstraße,without_existing_facility,1,21.25395945945224,10626.97972972612,tertiary
+500000,local_search,Textorstraße,without_existing_facility,1,26.815261263260474,13407.630631630238,tertiary
+500000,local_search,Theaterstraße,without_existing_facility,7,202.0601417715086,101030.0708857543,tertiary
+500000,local_search,Zeller Straße,without_existing_facility,1,23.559473587068176,11779.736793534088,tertiary
+1000000,greedy,(unnamed),without_existing_facility,4,44.676012113324745,22338.006056662372,tertiary
+1000000,greedy,Bahnhofstraße,without_existing_facility,7,267.87855003645785,133939.27501822892,tertiary
+1000000,greedy,Kranenkai,without_existing_facility,1,112.8413651188163,56420.68255940815,tertiary
+1000000,greedy,Ludwigstraße,without_existing_facility,5,243.32099474122572,121660.49737061285,tertiary
+1000000,greedy,Mainkai,without_existing_facility,4,174.1770270434204,87088.51352171018,tertiary
+1000000,greedy,Martin-Luther-Straße,without_existing_facility,2,79.05629860634974,39528.14930317487,secondary
+1000000,greedy,Neubaustraße,without_existing_facility,8,204.0217549957437,102010.87749787184,tertiary
+1000000,greedy,Oberer Mainkai,without_existing_facility,1,57.25469593472732,28627.34796736366,tertiary
+1000000,greedy,Pleichertorstraße,without_existing_facility,6,158.71816122391868,79359.08061195936,tertiary
+1000000,greedy,Rennweg,without_existing_facility,2,198.39225941492782,99196.1297074639,tertiary
+1000000,greedy,Rottendorfer Straße,without_existing_facility,5,135.0477905290887,67523.89526454435,tertiary
+1000000,greedy,Semmelstraße,without_existing_facility,1,21.25395945945224,10626.97972972612,tertiary
+1000000,greedy,Textorstraße,without_existing_facility,1,26.815261263260474,13407.630631630238,tertiary
+1000000,greedy,Theaterstraße,without_existing_facility,8,244.4501057736178,122225.05288680889,tertiary
+1000000,greedy,Zeller Straße,without_existing_facility,1,23.559473587068176,11779.736793534088,tertiary
+1000000,local_search,(unnamed),without_existing_facility,4,44.676012113324745,22338.006056662372,tertiary
+1000000,local_search,Bahnhofstraße,without_existing_facility,7,267.87855003645785,133939.27501822892,tertiary
+1000000,local_search,Kranenkai,without_existing_facility,1,112.8413651188163,56420.68255940815,tertiary
+1000000,local_search,Ludwigstraße,without_existing_facility,5,243.32099474122572,121660.49737061285,tertiary
+1000000,local_search,Mainkai,without_existing_facility,4,174.1770270434204,87088.51352171018,tertiary
+1000000,local_search,Martin-Luther-Straße,without_existing_facility,2,79.05629860634974,39528.14930317487,secondary
+1000000,local_search,Neubaustraße,without_existing_facility,8,204.0217549957437,102010.87749787184,tertiary
+1000000,local_search,Oberer Mainkai,without_existing_facility,1,57.25469593472732,28627.34796736366,tertiary
+1000000,local_search,Pleichertorstraße,without_existing_facility,6,158.71816122391868,79359.08061195936,tertiary
+1000000,local_search,Rennweg,without_existing_facility,2,198.39225941492782,99196.1297074639,tertiary
+1000000,local_search,Rottendorfer Straße,without_existing_facility,5,135.0477905290887,67523.89526454435,tertiary
+1000000,local_search,Semmelstraße,without_existing_facility,1,21.25395945945224,10626.97972972612,tertiary
+1000000,local_search,Textorstraße,without_existing_facility,1,26.815261263260474,13407.630631630238,tertiary
+1000000,local_search,Theaterstraße,without_existing_facility,8,244.4501057736178,122225.05288680889,tertiary
+1000000,local_search,Zeller Straße,without_existing_facility,1,23.559473587068176,11779.736793534088,tertiary
+1500000,greedy,(unnamed),without_existing_facility,4,44.676012113324745,22338.006056662372,tertiary
+1500000,greedy,Bahnhofstraße,without_existing_facility,7,267.87855003645785,133939.27501822892,tertiary
+1500000,greedy,Kranenkai,without_existing_facility,1,112.8413651188163,56420.68255940815,tertiary
+1500000,greedy,Ludwigstraße,without_existing_facility,5,243.32099474122572,121660.49737061285,tertiary
+1500000,greedy,Mainkai,without_existing_facility,5,293.5013206811866,146750.66034059328,tertiary
+1500000,greedy,Mainkai | Oberer Mainkai,without_existing_facility,1,138.19085918604264,69095.42959302133,tertiary
+1500000,greedy,Martin-Luther-Straße,without_existing_facility,2,79.05629860634974,39528.14930317487,secondary
+1500000,greedy,Neubaustraße,without_existing_facility,10,323.13126248802786,161565.63124401393,tertiary
+1500000,greedy,Oberer Mainkai,without_existing_facility,2,231.8619572745487,115930.97863727435,tertiary
+1500000,greedy,Pleichertorstraße,without_existing_facility,6,158.71816122391868,79359.08061195936,tertiary
+1500000,greedy,Rennweg,without_existing_facility,2,198.39225941492782,99196.1297074639,tertiary
+1500000,greedy,Rottendorfer Straße,without_existing_facility,6,250.54564547084243,125272.82273542121,tertiary
+1500000,greedy,Semmelstraße,without_existing_facility,1,21.25395945945224,10626.97972972612,tertiary
+1500000,greedy,Textorstraße,without_existing_facility,2,171.19112032312424,85595.56016156211,tertiary
+1500000,greedy,Theaterstraße,without_existing_facility,9,345.7732092610797,172886.60463053986,tertiary
+1500000,greedy,Zeller Straße,without_existing_facility,1,23.559473587068176,11779.736793534088,tertiary
+1500000,local_search,(unnamed),without_existing_facility,4,44.676012113324745,22338.006056662372,tertiary
+1500000,local_search,Bahnhofstraße,without_existing_facility,7,267.87855003645785,133939.27501822892,tertiary
+1500000,local_search,Kranenkai,without_existing_facility,1,112.8413651188163,56420.68255940815,tertiary
+1500000,local_search,Ludwigstraße,without_existing_facility,5,243.32099474122572,121660.49737061285,tertiary
+1500000,local_search,Mainkai,without_existing_facility,5,293.5013206811866,146750.66034059328,tertiary
+1500000,local_search,Mainkai | Oberer Mainkai,without_existing_facility,1,138.19085918604264,69095.42959302133,tertiary
+1500000,local_search,Martin-Luther-Straße,without_existing_facility,2,79.05629860634974,39528.14930317487,secondary
+1500000,local_search,Neubaustraße,without_existing_facility,10,323.13126248802786,161565.63124401393,tertiary
+1500000,local_search,Oberer Mainkai,without_existing_facility,2,231.8619572745487,115930.97863727435,tertiary
+1500000,local_search,Pleichertorstraße,without_existing_facility,6,158.71816122391868,79359.08061195936,tertiary
+1500000,local_search,Rennweg,without_existing_facility,2,198.39225941492782,99196.1297074639,tertiary
+1500000,local_search,Rottendorfer Straße,without_existing_facility,6,250.54564547084243,125272.82273542121,tertiary
+1500000,local_search,Semmelstraße,without_existing_facility,1,21.25395945945224,10626.97972972612,tertiary
+1500000,local_search,Textorstraße,without_existing_facility,2,171.19112032312424,85595.56016156211,tertiary
+1500000,local_search,Theaterstraße,without_existing_facility,9,345.7732092610797,172886.60463053986,tertiary
+1500000,local_search,Zeller Straße,without_existing_facility,1,23.559473587068176,11779.736793534088,tertiary

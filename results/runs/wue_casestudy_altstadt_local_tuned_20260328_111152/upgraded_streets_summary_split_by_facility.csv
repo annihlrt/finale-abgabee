@@ -1,0 +1,335 @@
+budget,solver,street_names,existing_bike_facility_status,n_segments,total_length_m,total_upgrade_cost_eur,highway_types
+1000000,greedy,(unnamed),without_existing_facility,8,85.1736126303264,42586.806315163194,residential ; tertiary
+1000000,greedy,Am Bruderhof,without_existing_facility,1,7.709222292361909,3854.6111461809546,residential
+1000000,greedy,Annastraße,without_existing_facility,1,11.326978391422792,5663.489195711396,residential
+1000000,greedy,Augustinerstraße,without_existing_facility,1,5.549303267631663,2774.6516338158312,unclassified
+1000000,greedy,Badergasse,without_existing_facility,1,13.013455734580893,6506.727867290447,residential
+1000000,greedy,Bahnhofstraße,without_existing_facility,4,105.05703696834121,52528.5184841706,tertiary
+1000000,greedy,Crevennastraße,without_existing_facility,1,15.44753398494603,7723.766992473015,residential
+1000000,greedy,Domerpfarrgasse,without_existing_facility,2,43.6116854878298,21805.8427439149,residential
+1000000,greedy,Domerschulstraße,without_existing_facility,3,35.08806497128807,17544.03248564404,residential
+1000000,greedy,Dominikanergasse,without_existing_facility,1,9.104133642632348,4552.066821316174,residential
+1000000,greedy,Ebracher Gasse,without_existing_facility,1,1.821362959306971,910.6814796534854,residential
+1000000,greedy,Elefantengasse,without_existing_facility,1,11.858114399337124,5929.057199668562,residential
+1000000,greedy,Franziskanergasse,without_existing_facility,1,6.788153398252944,3394.076699126472,residential
+1000000,greedy,Franziskanerplatz,without_existing_facility,2,20.257962144810467,10128.981072405235,residential
+1000000,greedy,Haugerpfarrgasse,without_existing_facility,1,15.7870547365419,7893.527368270951,residential
+1000000,greedy,Hofstraße,without_existing_facility,1,17.080388849823457,8540.194424911728,residential
+1000000,greedy,Ingolstadter Hof,without_existing_facility,1,18.39525342477973,9197.626712389867,residential
+1000000,greedy,Juliuspromenade,without_existing_facility,1,3.729016645770991,1864.5083228854955,residential
+1000000,greedy,Karmelitenstraße,without_existing_facility,1,35.12516063690831,17562.58031845416,residential
+1000000,greedy,Kliebertstraße,without_existing_facility,1,10.79107026419087,5395.535132095435,residential
+1000000,greedy,Klinikstraße,without_existing_facility,1,16.569090224677744,8284.545112338872,residential
+1000000,greedy,Koellikerstraße,without_existing_facility,6,79.76422375071922,39882.11187535962,residential ; residential | service
+1000000,greedy,Ludwigstraße,without_existing_facility,3,130.03353362622053,65016.76681311026,tertiary
+1000000,greedy,Mainkai,without_existing_facility,2,47.070164373699825,23535.08218684991,tertiary
+1000000,greedy,Martin-Luther-Straße,without_existing_facility,2,79.05629860634974,39528.14930317487,secondary
+1000000,greedy,Martinstraße,without_existing_facility,2,26.632411534334857,13316.20576716743,residential
+1000000,greedy,Neubaustraße,without_existing_facility,5,83.16931751399964,41584.65875699982,tertiary
+1000000,greedy,Nigglweg,without_existing_facility,4,52.91137724264688,26455.68862132344,unclassified
+1000000,greedy,Oberthürstraße,without_existing_facility,1,16.901795054950224,8450.897527475112,residential
+1000000,greedy,Paradeplatz,without_existing_facility,1,9.55297733273068,4776.488666365341,unclassified
+1000000,greedy,Plattnerstraße,without_existing_facility,2,61.365420086445084,30682.71004322254,residential
+1000000,greedy,Pleichertorstraße,without_existing_facility,6,158.71816122391868,79359.08061195936,tertiary
+1000000,greedy,Pleicherwall,without_existing_facility,3,21.89283526383385,10946.417631916926,residential
+1000000,greedy,Rennweg,without_existing_facility,2,198.39225941492782,99196.1297074639,tertiary
+1000000,greedy,Rottendorfer Straße,without_existing_facility,4,54.42011824419859,27210.059122099294,tertiary
+1000000,greedy,Sanderstraße,without_existing_facility,2,27.06120004696569,13530.600023482844,residential
+1000000,greedy,Schönthalstraße,without_existing_facility,3,41.05152150720197,20525.76075360099,residential
+1000000,greedy,Semmelstraße,without_existing_facility,2,26.583743200943395,13291.871600471697,residential ; tertiary
+1000000,greedy,Textorstraße,without_existing_facility,1,26.815261263260474,13407.630631630238,tertiary
+1000000,greedy,Theaterplatz,without_existing_facility,1,67.03974740682767,33519.87370341383,residential
+1000000,greedy,Theaterstraße,without_existing_facility,8,244.4501057736178,122225.05288680889,tertiary
+1000000,greedy,Theresienstraße,without_existing_facility,1,3.394988851093271,1697.4944255466355,residential
+1000000,greedy,Wolfhartsgasse,without_existing_facility,1,22.144255476132745,11072.127738066372,residential
+1000000,greedy,Zeller Straße,without_existing_facility,2,30.953326495946037,15476.66324797302,residential ; tertiary
+1000000,local_search,(unnamed),without_existing_facility,8,85.1736126303264,42586.806315163194,residential ; tertiary
+1000000,local_search,Am Bruderhof,without_existing_facility,1,7.709222292361909,3854.6111461809546,residential
+1000000,local_search,Annastraße,without_existing_facility,1,11.326978391422792,5663.489195711396,residential
+1000000,local_search,Augustinerstraße,without_existing_facility,1,5.549303267631663,2774.6516338158312,unclassified
+1000000,local_search,Badergasse,without_existing_facility,1,13.013455734580893,6506.727867290447,residential
+1000000,local_search,Bahnhofstraße,without_existing_facility,4,105.05703696834121,52528.5184841706,tertiary
+1000000,local_search,Crevennastraße,without_existing_facility,1,15.44753398494603,7723.766992473015,residential
+1000000,local_search,Domerpfarrgasse,without_existing_facility,2,43.6116854878298,21805.8427439149,residential
+1000000,local_search,Domerschulstraße,without_existing_facility,3,35.08806497128807,17544.03248564404,residential
+1000000,local_search,Dominikanergasse,without_existing_facility,1,9.104133642632348,4552.066821316174,residential
+1000000,local_search,Ebracher Gasse,without_existing_facility,1,1.821362959306971,910.6814796534854,residential
+1000000,local_search,Elefantengasse,without_existing_facility,1,11.858114399337124,5929.057199668562,residential
+1000000,local_search,Franziskanergasse,without_existing_facility,1,6.788153398252944,3394.076699126472,residential
+1000000,local_search,Franziskanerplatz,without_existing_facility,2,20.257962144810467,10128.981072405235,residential
+1000000,local_search,Haugerpfarrgasse,without_existing_facility,1,15.7870547365419,7893.527368270951,residential
+1000000,local_search,Hofstraße,without_existing_facility,1,17.080388849823457,8540.194424911728,residential
+1000000,local_search,Ingolstadter Hof,without_existing_facility,1,18.39525342477973,9197.626712389867,residential
+1000000,local_search,Juliuspromenade,without_existing_facility,1,3.729016645770991,1864.5083228854955,residential
+1000000,local_search,Karmelitenstraße,without_existing_facility,1,35.12516063690831,17562.58031845416,residential
+1000000,local_search,Kliebertstraße,without_existing_facility,1,10.79107026419087,5395.535132095435,residential
+1000000,local_search,Klinikstraße,without_existing_facility,1,16.569090224677744,8284.545112338872,residential
+1000000,local_search,Koellikerstraße,without_existing_facility,6,79.76422375071922,39882.11187535962,residential ; residential | service
+1000000,local_search,Ludwigstraße,without_existing_facility,3,130.03353362622053,65016.76681311026,tertiary
+1000000,local_search,Mainkai,without_existing_facility,2,47.070164373699825,23535.08218684991,tertiary
+1000000,local_search,Martin-Luther-Straße,without_existing_facility,2,79.05629860634974,39528.14930317487,secondary
+1000000,local_search,Martinstraße,without_existing_facility,2,26.632411534334857,13316.20576716743,residential
+1000000,local_search,Neubaustraße,without_existing_facility,5,83.16931751399964,41584.65875699982,tertiary
+1000000,local_search,Nigglweg,without_existing_facility,4,52.91137724264688,26455.68862132344,unclassified
+1000000,local_search,Oberthürstraße,without_existing_facility,1,16.901795054950224,8450.897527475112,residential
+1000000,local_search,Paradeplatz,without_existing_facility,1,9.55297733273068,4776.488666365341,unclassified
+1000000,local_search,Plattnerstraße,without_existing_facility,2,61.365420086445084,30682.71004322254,residential
+1000000,local_search,Pleichertorstraße,without_existing_facility,6,158.71816122391868,79359.08061195936,tertiary
+1000000,local_search,Pleicherwall,without_existing_facility,3,21.89283526383385,10946.417631916926,residential
+1000000,local_search,Rennweg,without_existing_facility,2,198.39225941492782,99196.1297074639,tertiary
+1000000,local_search,Rottendorfer Straße,without_existing_facility,4,54.42011824419859,27210.059122099294,tertiary
+1000000,local_search,Sanderstraße,without_existing_facility,2,27.06120004696569,13530.600023482844,residential
+1000000,local_search,Schönthalstraße,without_existing_facility,3,41.05152150720197,20525.76075360099,residential
+1000000,local_search,Semmelstraße,without_existing_facility,2,26.583743200943395,13291.871600471697,residential ; tertiary
+1000000,local_search,Textorstraße,without_existing_facility,1,26.815261263260474,13407.630631630238,tertiary
+1000000,local_search,Theaterplatz,without_existing_facility,1,67.03974740682767,33519.87370341383,residential
+1000000,local_search,Theaterstraße,without_existing_facility,8,244.4501057736178,122225.05288680889,tertiary
+1000000,local_search,Theresienstraße,without_existing_facility,1,3.394988851093271,1697.4944255466355,residential
+1000000,local_search,Wolfhartsgasse,without_existing_facility,1,22.144255476132745,11072.127738066372,residential
+1000000,local_search,Zeller Straße,without_existing_facility,2,30.953326495946037,15476.66324797302,residential ; tertiary
+2000000,greedy,(unnamed),without_existing_facility,9,95.32019391821069,47660.09695910534,residential ; tertiary
+2000000,greedy,Am Bruderhof,without_existing_facility,2,72.37665896351919,36188.329481759596,path | residential ; residential
+2000000,greedy,Annastraße,without_existing_facility,1,11.326978391422792,5663.489195711396,residential
+2000000,greedy,Augustinerstraße,without_existing_facility,1,5.549303267631663,2774.6516338158312,unclassified
+2000000,greedy,Badergasse,without_existing_facility,1,13.013455734580893,6506.727867290447,residential
+2000000,greedy,Bahnhofstraße,without_existing_facility,7,267.87855003645785,133939.27501822892,tertiary
+2000000,greedy,Bismarckstraße,without_existing_facility,1,9.523403184919108,4761.7015924595535,residential
+2000000,greedy,Bronnbachergasse,without_existing_facility,1,6.748407542310214,3374.203771155107,residential
+2000000,greedy,Crevennastraße,without_existing_facility,1,15.44753398494603,7723.766992473015,residential
+2000000,greedy,Domerpfarrgasse,without_existing_facility,3,80.01851739063329,40009.25869531665,residential
+2000000,greedy,Domerschulstraße,without_existing_facility,8,219.8761656888074,109938.0828444037,residential
+2000000,greedy,Dominikanergasse,without_existing_facility,3,70.21599411483274,35107.997057416374,residential
+2000000,greedy,Ebracher Gasse,without_existing_facility,1,1.821362959306971,910.6814796534854,residential
+2000000,greedy,Elefantengasse,without_existing_facility,1,11.858114399337124,5929.057199668562,residential
+2000000,greedy,Elstergasse,without_existing_facility,1,30.829766102542845,15414.883051271421,residential
+2000000,greedy,Franz-von-Rinecker-Weg,without_existing_facility,1,16.587986355055563,8293.993177527782,residential
+2000000,greedy,Franziskanergasse,without_existing_facility,1,6.788153398252944,3394.076699126472,residential
+2000000,greedy,Franziskanerplatz,without_existing_facility,2,20.257962144810467,10128.981072405235,residential
+2000000,greedy,Haugerpfarrgasse,without_existing_facility,2,37.66481248841811,18832.40624420905,residential
+2000000,greedy,Heinestraße,without_existing_facility,1,28.28233785893864,14141.16892946932,residential
+2000000,greedy,Hofstraße,without_existing_facility,3,52.02078337984039,26010.391689920194,residential
+2000000,greedy,Ingolstadter Hof,without_existing_facility,1,18.39525342477973,9197.626712389867,residential
+2000000,greedy,Juliuspromenade,without_existing_facility,2,11.19817784695822,5599.08892347911,residential
+2000000,greedy,Kapuzinerstraße,without_existing_facility,1,39.01827143827344,19509.13571913672,residential
+2000000,greedy,Karmelitenstraße,without_existing_facility,1,35.12516063690831,17562.58031845416,residential
+2000000,greedy,Kartause,without_existing_facility,1,17.775609813920237,8887.804906960118,residential
+2000000,greedy,Kliebertstraße,without_existing_facility,1,10.79107026419087,5395.535132095435,residential
+2000000,greedy,Klinikstraße,without_existing_facility,4,117.21561953321412,58607.80976660707,residential
+2000000,greedy,Koellikerstraße,without_existing_facility,7,119.87426223559308,59937.13111779654,residential ; residential | service
+2000000,greedy,Kohlenhofstraße,without_existing_facility,1,17.658626808536155,8829.313404268078,residential
+2000000,greedy,Kranenkai,without_existing_facility,1,112.8413651188163,56420.68255940815,tertiary
+2000000,greedy,Landwehrstraße,without_existing_facility,1,15.47994631768699,7739.973158843494,residential
+2000000,greedy,Ludwigstraße,without_existing_facility,5,243.32099474122572,121660.49737061285,tertiary
+2000000,greedy,Mainkai,without_existing_facility,4,174.1770270434204,87088.51352171018,tertiary
+2000000,greedy,Martin-Luther-Straße,without_existing_facility,2,79.05629860634974,39528.14930317487,secondary
+2000000,greedy,Martinstraße,without_existing_facility,3,61.175472196776454,30587.736098388224,residential
+2000000,greedy,Neubaustraße,without_existing_facility,8,204.0217549957437,102010.87749787184,tertiary
+2000000,greedy,Nigglweg,without_existing_facility,4,52.91137724264688,26455.68862132344,unclassified
+2000000,greedy,Oberer Mainkai,without_existing_facility,1,57.25469593472732,28627.34796736366,tertiary
+2000000,greedy,Oberthürstraße,without_existing_facility,2,48.960453079741896,24480.226539870942,residential
+2000000,greedy,Paradeplatz,without_existing_facility,1,9.55297733273068,4776.488666365341,unclassified
+2000000,greedy,Plattnerstraße,without_existing_facility,2,61.365420086445084,30682.71004322254,residential
+2000000,greedy,Pleichertorstraße,without_existing_facility,6,158.71816122391868,79359.08061195936,tertiary
+2000000,greedy,Pleicherwall,without_existing_facility,3,21.89283526383385,10946.417631916926,residential
+2000000,greedy,Rennweg,without_existing_facility,2,198.39225941492782,99196.1297074639,tertiary
+2000000,greedy,Rottendorfer Straße,without_existing_facility,6,250.54564547084243,125272.82273542121,tertiary
+2000000,greedy,Rüdigerstraße,without_existing_facility,2,21.057065328226237,10528.53266411312,residential
+2000000,greedy,Sanderstraße,without_existing_facility,5,89.247202070501,44623.6010352505,residential
+2000000,greedy,Schönthalstraße,without_existing_facility,4,100.0877739214034,50043.886960701704,residential
+2000000,greedy,Semmelstraße,without_existing_facility,5,117.37820899233161,58689.104496165804,residential ; tertiary
+2000000,greedy,Stephanstraße,without_existing_facility,1,33.296537179710384,16648.268589855194,residential
+2000000,greedy,Stephanstraße | Wilhelm-Schwinn-Platz,without_existing_facility,1,31.607026700315664,15803.513350157831,residential | service
+2000000,greedy,Textorstraße,without_existing_facility,1,26.815261263260474,13407.630631630238,tertiary
+2000000,greedy,Theaterplatz,without_existing_facility,1,67.03974740682767,33519.87370341383,residential
+2000000,greedy,Theaterstraße,without_existing_facility,8,244.4501057736178,122225.05288680889,tertiary
+2000000,greedy,Theresienstraße,without_existing_facility,1,3.394988851093271,1697.4944255466355,residential
+2000000,greedy,Wolfhartsgasse,without_existing_facility,1,22.144255476132745,11072.127738066372,residential
+2000000,greedy,Zeller Straße,without_existing_facility,2,30.953326495946037,15476.66324797302,residential ; tertiary
+2000000,local_search,(unnamed),without_existing_facility,9,95.32019391821069,47660.09695910534,residential ; tertiary
+2000000,local_search,Am Bruderhof,without_existing_facility,2,72.37665896351919,36188.329481759596,path | residential ; residential
+2000000,local_search,Annastraße,without_existing_facility,1,11.326978391422792,5663.489195711396,residential
+2000000,local_search,Augustinerstraße,without_existing_facility,1,5.549303267631663,2774.6516338158312,unclassified
+2000000,local_search,Badergasse,without_existing_facility,1,13.013455734580893,6506.727867290447,residential
+2000000,local_search,Bahnhofstraße,without_existing_facility,7,267.87855003645785,133939.27501822892,tertiary
+2000000,local_search,Bismarckstraße,without_existing_facility,1,9.523403184919108,4761.7015924595535,residential
+2000000,local_search,Bronnbachergasse,without_existing_facility,1,6.748407542310214,3374.203771155107,residential
+2000000,local_search,Crevennastraße,without_existing_facility,1,15.44753398494603,7723.766992473015,residential
+2000000,local_search,Domerpfarrgasse,without_existing_facility,3,80.01851739063329,40009.25869531665,residential
+2000000,local_search,Domerschulstraße,without_existing_facility,8,219.8761656888074,109938.0828444037,residential
+2000000,local_search,Dominikanergasse,without_existing_facility,3,70.21599411483274,35107.997057416374,residential
+2000000,local_search,Ebracher Gasse,without_existing_facility,1,1.821362959306971,910.6814796534854,residential
+2000000,local_search,Elefantengasse,without_existing_facility,1,11.858114399337124,5929.057199668562,residential
+2000000,local_search,Elstergasse,without_existing_facility,1,30.829766102542845,15414.883051271421,residential
+2000000,local_search,Franz-von-Rinecker-Weg,without_existing_facility,1,16.587986355055563,8293.993177527782,residential
+2000000,local_search,Franziskanergasse,without_existing_facility,1,6.788153398252944,3394.076699126472,residential
+2000000,local_search,Franziskanerplatz,without_existing_facility,2,20.257962144810467,10128.981072405235,residential
+2000000,local_search,Haugerpfarrgasse,without_existing_facility,2,37.66481248841811,18832.40624420905,residential
+2000000,local_search,Heinestraße,without_existing_facility,1,28.28233785893864,14141.16892946932,residential
+2000000,local_search,Hofstraße,without_existing_facility,3,52.02078337984039,26010.391689920194,residential
+2000000,local_search,Ingolstadter Hof,without_existing_facility,1,18.39525342477973,9197.626712389867,residential
+2000000,local_search,Juliuspromenade,without_existing_facility,2,11.19817784695822,5599.08892347911,residential
+2000000,local_search,Kapuzinerstraße,without_existing_facility,1,39.01827143827344,19509.13571913672,residential
+2000000,local_search,Karmelitenstraße,without_existing_facility,1,35.12516063690831,17562.58031845416,residential
+2000000,local_search,Kartause,without_existing_facility,1,17.775609813920237,8887.804906960118,residential
+2000000,local_search,Kliebertstraße,without_existing_facility,1,10.79107026419087,5395.535132095435,residential
+2000000,local_search,Klinikstraße,without_existing_facility,4,117.21561953321412,58607.80976660707,residential
+2000000,local_search,Koellikerstraße,without_existing_facility,7,119.87426223559308,59937.13111779654,residential ; residential | service
+2000000,local_search,Kohlenhofstraße,without_existing_facility,1,17.658626808536155,8829.313404268078,residential
+2000000,local_search,Kranenkai,without_existing_facility,1,112.8413651188163,56420.68255940815,tertiary
+2000000,local_search,Landwehrstraße,without_existing_facility,1,15.47994631768699,7739.973158843494,residential
+2000000,local_search,Ludwigstraße,without_existing_facility,5,243.32099474122572,121660.49737061285,tertiary
+2000000,local_search,Mainkai,without_existing_facility,4,174.1770270434204,87088.51352171018,tertiary
+2000000,local_search,Martin-Luther-Straße,without_existing_facility,2,79.05629860634974,39528.14930317487,secondary
+2000000,local_search,Martinstraße,without_existing_facility,3,61.175472196776454,30587.736098388224,residential
+2000000,local_search,Neubaustraße,without_existing_facility,8,204.0217549957437,102010.87749787184,tertiary
+2000000,local_search,Nigglweg,without_existing_facility,4,52.91137724264688,26455.68862132344,unclassified
+2000000,local_search,Oberer Mainkai,without_existing_facility,1,57.25469593472732,28627.34796736366,tertiary
+2000000,local_search,Oberthürstraße,without_existing_facility,2,48.960453079741896,24480.226539870942,residential
+2000000,local_search,Paradeplatz,without_existing_facility,1,9.55297733273068,4776.488666365341,unclassified
+2000000,local_search,Plattnerstraße,without_existing_facility,2,61.365420086445084,30682.71004322254,residential
+2000000,local_search,Pleichertorstraße,without_existing_facility,6,158.71816122391868,79359.08061195936,tertiary
+2000000,local_search,Pleicherwall,without_existing_facility,3,21.89283526383385,10946.417631916926,residential
+2000000,local_search,Rennweg,without_existing_facility,2,198.39225941492782,99196.1297074639,tertiary
+2000000,local_search,Rottendorfer Straße,without_existing_facility,6,250.54564547084243,125272.82273542121,tertiary
+2000000,local_search,Rüdigerstraße,without_existing_facility,2,21.057065328226237,10528.53266411312,residential
+2000000,local_search,Sanderstraße,without_existing_facility,5,89.247202070501,44623.6010352505,residential
+2000000,local_search,Schönthalstraße,without_existing_facility,4,100.0877739214034,50043.886960701704,residential
+2000000,local_search,Semmelstraße,without_existing_facility,5,117.37820899233161,58689.104496165804,residential ; tertiary
+2000000,local_search,Stephanstraße,without_existing_facility,1,33.296537179710384,16648.268589855194,residential
+2000000,local_search,Stephanstraße | Wilhelm-Schwinn-Platz,without_existing_facility,1,31.607026700315664,15803.513350157831,residential | service
+2000000,local_search,Textorstraße,without_existing_facility,1,26.815261263260474,13407.630631630238,tertiary
+2000000,local_search,Theaterplatz,without_existing_facility,1,67.03974740682767,33519.87370341383,residential
+2000000,local_search,Theaterstraße,without_existing_facility,8,244.4501057736178,122225.05288680889,tertiary
+2000000,local_search,Theresienstraße,without_existing_facility,1,3.394988851093271,1697.4944255466355,residential
+2000000,local_search,Wolfhartsgasse,without_existing_facility,1,22.144255476132745,11072.127738066372,residential
+2000000,local_search,Zeller Straße,without_existing_facility,2,30.953326495946037,15476.66324797302,residential ; tertiary
+3000000,greedy,(unnamed),without_existing_facility,9,95.32019391821069,47660.09695910534,residential ; tertiary
+3000000,greedy,Alte Kasernstraße,without_existing_facility,1,42.65105812235846,21325.529061179226,residential
+3000000,greedy,Am Bruderhof,without_existing_facility,2,72.37665896351919,36188.329481759596,path | residential ; residential
+3000000,greedy,Annastraße,without_existing_facility,2,70.91461179089436,35457.30589544718,residential
+3000000,greedy,Augustinerstraße,without_existing_facility,2,31.949151837940626,15974.575918970313,unclassified
+3000000,greedy,Badergasse,without_existing_facility,2,91.5649157761714,45782.4578880857,residential
+3000000,greedy,Bahnhofstraße,without_existing_facility,7,267.87855003645785,133939.27501822892,tertiary
+3000000,greedy,Barbarossaplatz | Haugerpfarrgasse,without_existing_facility,1,36.952807552757385,18476.403776378695,residential
+3000000,greedy,Bismarckstraße,without_existing_facility,1,9.523403184919108,4761.7015924595535,residential
+3000000,greedy,Bronnbachergasse,without_existing_facility,1,6.748407542310214,3374.203771155107,residential
+3000000,greedy,Crevennastraße,without_existing_facility,1,15.44753398494603,7723.766992473015,residential
+3000000,greedy,Domerpfarrgasse,without_existing_facility,3,80.01851739063329,40009.25869531665,residential
+3000000,greedy,Domerschulstraße,without_existing_facility,11,367.26532276777715,183632.66138388857,residential
+3000000,greedy,Dominikanergasse,without_existing_facility,4,114.09518006302174,57047.590031510874,residential
+3000000,greedy,Ebracher Gasse,without_existing_facility,1,1.821362959306971,910.6814796534854,residential
+3000000,greedy,Elefantengasse,without_existing_facility,1,11.858114399337124,5929.057199668562,residential
+3000000,greedy,Elstergasse,without_existing_facility,1,30.829766102542845,15414.883051271421,residential
+3000000,greedy,Franz-von-Rinecker-Weg,without_existing_facility,1,16.587986355055563,8293.993177527782,residential
+3000000,greedy,Franziskanergasse,without_existing_facility,2,53.412568556158135,26706.284278079067,residential
+3000000,greedy,Franziskanerplatz,without_existing_facility,3,97.95607703870849,48978.038519354246,residential
+3000000,greedy,Haugerpfarrgasse,without_existing_facility,2,37.66481248841811,18832.40624420905,residential
+3000000,greedy,Heinestraße,without_existing_facility,2,87.27414135193283,43637.07067596642,residential
+3000000,greedy,Hofstraße,without_existing_facility,3,52.02078337984039,26010.391689920194,residential
+3000000,greedy,Ingolstadter Hof,without_existing_facility,2,88.00596740774265,44002.98370387132,residential
+3000000,greedy,Juliuspromenade,without_existing_facility,2,11.19817784695822,5599.08892347911,residential
+3000000,greedy,Kapuzinerstraße,without_existing_facility,2,75.04348542213009,37521.742711065046,residential
+3000000,greedy,Karmelitenstraße,without_existing_facility,1,35.12516063690831,17562.58031845416,residential
+3000000,greedy,Kartause,without_existing_facility,2,50.81637656465378,25408.188282326886,residential
+3000000,greedy,Kliebertstraße,without_existing_facility,1,10.79107026419087,5395.535132095435,residential
+3000000,greedy,Klinikstraße,without_existing_facility,5,172.92872149647172,86464.36074823586,residential
+3000000,greedy,Klostergasse,without_existing_facility,1,42.5015618580033,21250.78092900165,residential
+3000000,greedy,Koellikerstraße,without_existing_facility,8,219.37430686629938,109687.15343314968,residential ; residential | service
+3000000,greedy,Kohlenhofstraße,without_existing_facility,1,17.658626808536155,8829.313404268078,residential
+3000000,greedy,Kranenkai,without_existing_facility,1,112.8413651188163,56420.68255940815,tertiary
+3000000,greedy,Kroatengasse,without_existing_facility,1,81.9760762798492,40988.038139924596,residential
+3000000,greedy,Landwehrstraße,without_existing_facility,2,35.639489653274254,17819.74482663713,residential
+3000000,greedy,Ludwigstraße,without_existing_facility,5,243.32099474122572,121660.49737061285,tertiary
+3000000,greedy,Mainkai,without_existing_facility,5,293.5013206811866,146750.66034059328,tertiary
+3000000,greedy,Martin-Luther-Straße,without_existing_facility,2,79.05629860634974,39528.14930317487,secondary
+3000000,greedy,Martinstraße,without_existing_facility,3,61.175472196776454,30587.736098388224,residential
+3000000,greedy,Neubaustraße,without_existing_facility,9,262.849699931282,131424.84996564098,tertiary
+3000000,greedy,Nigglweg,without_existing_facility,4,52.91137724264688,26455.68862132344,unclassified
+3000000,greedy,Oberer Mainkai,without_existing_facility,1,57.25469593472732,28627.34796736366,tertiary
+3000000,greedy,Oberthürstraße,without_existing_facility,3,86.07903658918754,43039.51829459377,residential
+3000000,greedy,Paradeplatz,without_existing_facility,2,108.78926017665752,54394.630088328755,unclassified
+3000000,greedy,Plattnerstraße,without_existing_facility,2,61.365420086445084,30682.71004322254,residential
+3000000,greedy,Pleichertorstraße,without_existing_facility,6,158.71816122391868,79359.08061195936,tertiary
+3000000,greedy,Pleicherwall,without_existing_facility,3,21.89283526383385,10946.417631916926,residential
+3000000,greedy,Rennweg,without_existing_facility,2,198.39225941492782,99196.1297074639,tertiary
+3000000,greedy,Rennweger Ring,without_existing_facility,1,35.56016949183951,17780.084745919754,unclassified
+3000000,greedy,Rottendorfer Straße,without_existing_facility,6,250.54564547084243,125272.82273542121,tertiary
+3000000,greedy,Rüdigerstraße,without_existing_facility,2,21.057065328226237,10528.53266411312,residential
+3000000,greedy,Sanderstraße,without_existing_facility,5,89.247202070501,44623.6010352505,residential
+3000000,greedy,Sankt-Benedikt-Straße,without_existing_facility,1,37.92393644170801,18961.968220854003,residential
+3000000,greedy,Schönthalstraße,without_existing_facility,4,100.0877739214034,50043.886960701704,residential
+3000000,greedy,Semmelstraße,without_existing_facility,6,179.3240423858702,89662.0211929351,residential ; tertiary
+3000000,greedy,Spitalgasse,without_existing_facility,1,34.02070251742282,17010.35125871141,residential
+3000000,greedy,Stephanstraße,without_existing_facility,2,89.06595891438525,44532.979457192625,residential
+3000000,greedy,Stephanstraße | Wilhelm-Schwinn-Platz,without_existing_facility,1,31.607026700315664,15803.513350157831,residential | service
+3000000,greedy,Textorstraße,without_existing_facility,2,171.19112032312424,85595.56016156211,tertiary
+3000000,greedy,Theaterplatz,without_existing_facility,1,67.03974740682767,33519.87370341383,residential
+3000000,greedy,Theaterstraße,without_existing_facility,9,345.7732092610797,172886.60463053986,tertiary
+3000000,greedy,Theresienstraße,without_existing_facility,2,35.91706840627144,17958.53420313572,residential
+3000000,greedy,Wolfhartsgasse,without_existing_facility,3,139.3139911092743,69656.99555463716,residential
+3000000,greedy,Zeller Straße,without_existing_facility,2,30.953326495946037,15476.66324797302,residential ; tertiary
+3000000,local_search,(unnamed),without_existing_facility,9,95.32019391821069,47660.09695910534,residential ; tertiary
+3000000,local_search,Alte Kasernstraße,without_existing_facility,1,42.65105812235846,21325.529061179226,residential
+3000000,local_search,Am Bruderhof,without_existing_facility,2,72.37665896351919,36188.329481759596,path | residential ; residential
+3000000,local_search,Annastraße,without_existing_facility,2,70.91461179089436,35457.30589544718,residential
+3000000,local_search,Augustinerstraße,without_existing_facility,2,31.949151837940626,15974.575918970313,unclassified
+3000000,local_search,Badergasse,without_existing_facility,2,91.5649157761714,45782.4578880857,residential
+3000000,local_search,Bahnhofstraße,without_existing_facility,7,267.87855003645785,133939.27501822892,tertiary
+3000000,local_search,Barbarossaplatz | Haugerpfarrgasse,without_existing_facility,1,36.952807552757385,18476.403776378695,residential
+3000000,local_search,Bismarckstraße,without_existing_facility,1,9.523403184919108,4761.7015924595535,residential
+3000000,local_search,Bronnbachergasse,without_existing_facility,1,6.748407542310214,3374.203771155107,residential
+3000000,local_search,Crevennastraße,without_existing_facility,1,15.44753398494603,7723.766992473015,residential
+3000000,local_search,Domerpfarrgasse,without_existing_facility,3,80.01851739063329,40009.25869531665,residential
+3000000,local_search,Domerschulstraße,without_existing_facility,11,367.26532276777715,183632.66138388857,residential
+3000000,local_search,Dominikanergasse,without_existing_facility,4,114.09518006302174,57047.590031510874,residential
+3000000,local_search,Ebracher Gasse,without_existing_facility,1,1.821362959306971,910.6814796534854,residential
+3000000,local_search,Elefantengasse,without_existing_facility,1,11.858114399337124,5929.057199668562,residential
+3000000,local_search,Elstergasse,without_existing_facility,1,30.829766102542845,15414.883051271421,residential
+3000000,local_search,Franz-von-Rinecker-Weg,without_existing_facility,1,16.587986355055563,8293.993177527782,residential
+3000000,local_search,Franziskanergasse,without_existing_facility,2,53.412568556158135,26706.284278079067,residential
+3000000,local_search,Franziskanerplatz,without_existing_facility,3,97.95607703870849,48978.038519354246,residential
+3000000,local_search,Haugerpfarrgasse,without_existing_facility,2,37.66481248841811,18832.40624420905,residential
+3000000,local_search,Heinestraße,without_existing_facility,2,87.27414135193283,43637.07067596642,residential
+3000000,local_search,Hofstraße,without_existing_facility,3,52.02078337984039,26010.391689920194,residential
+3000000,local_search,Ingolstadter Hof,without_existing_facility,2,88.00596740774265,44002.98370387132,residential
+3000000,local_search,Juliuspromenade,without_existing_facility,2,11.19817784695822,5599.08892347911,residential
+3000000,local_search,Kapuzinerstraße,without_existing_facility,2,75.04348542213009,37521.742711065046,residential
+3000000,local_search,Karmelitenstraße,without_existing_facility,1,35.12516063690831,17562.58031845416,residential
+3000000,local_search,Kartause,without_existing_facility,2,50.81637656465378,25408.188282326886,residential
+3000000,local_search,Kliebertstraße,without_existing_facility,1,10.79107026419087,5395.535132095435,residential
+3000000,local_search,Klinikstraße,without_existing_facility,5,172.92872149647172,86464.36074823586,residential
+3000000,local_search,Klostergasse,without_existing_facility,1,42.5015618580033,21250.78092900165,residential
+3000000,local_search,Koellikerstraße,without_existing_facility,8,219.37430686629938,109687.15343314968,residential ; residential | service
+3000000,local_search,Kohlenhofstraße,without_existing_facility,1,17.658626808536155,8829.313404268078,residential
+3000000,local_search,Kranenkai,without_existing_facility,1,112.8413651188163,56420.68255940815,tertiary
+3000000,local_search,Kroatengasse,without_existing_facility,1,81.9760762798492,40988.038139924596,residential
+3000000,local_search,Landwehrstraße,without_existing_facility,2,35.639489653274254,17819.74482663713,residential
+3000000,local_search,Ludwigstraße,without_existing_facility,5,243.32099474122572,121660.49737061285,tertiary
+3000000,local_search,Mainkai,without_existing_facility,5,293.5013206811866,146750.66034059328,tertiary
+3000000,local_search,Martin-Luther-Straße,without_existing_facility,2,79.05629860634974,39528.14930317487,secondary
+3000000,local_search,Martinstraße,without_existing_facility,3,61.175472196776454,30587.736098388224,residential
+3000000,local_search,Neubaustraße,without_existing_facility,9,262.849699931282,131424.84996564098,tertiary
+3000000,local_search,Nigglweg,without_existing_facility,4,52.91137724264688,26455.68862132344,unclassified
+3000000,local_search,Oberer Mainkai,without_existing_facility,1,57.25469593472732,28627.34796736366,tertiary
+3000000,local_search,Oberthürstraße,without_existing_facility,3,86.07903658918754,43039.51829459377,residential
+3000000,local_search,Paradeplatz,without_existing_facility,2,108.78926017665752,54394.630088328755,unclassified
+3000000,local_search,Plattnerstraße,without_existing_facility,2,61.365420086445084,30682.71004322254,residential
+3000000,local_search,Pleichertorstraße,without_existing_facility,6,158.71816122391868,79359.08061195936,tertiary
+3000000,local_search,Pleicherwall,without_existing_facility,3,21.89283526383385,10946.417631916926,residential
+3000000,local_search,Rennweg,without_existing_facility,2,198.39225941492782,99196.1297074639,tertiary
+3000000,local_search,Rennweger Ring,without_existing_facility,1,35.56016949183951,17780.084745919754,unclassified
+3000000,local_search,Rottendorfer Straße,without_existing_facility,6,250.54564547084243,125272.82273542121,tertiary
+3000000,local_search,Rüdigerstraße,without_existing_facility,2,21.057065328226237,10528.53266411312,residential
+3000000,local_search,Sanderstraße,without_existing_facility,5,89.247202070501,44623.6010352505,residential
+3000000,local_search,Sankt-Benedikt-Straße,without_existing_facility,1,37.92393644170801,18961.968220854003,residential
+3000000,local_search,Schönthalstraße,without_existing_facility,4,100.0877739214034,50043.886960701704,residential
+3000000,local_search,Semmelstraße,without_existing_facility,6,179.3240423858702,89662.0211929351,residential ; tertiary
+3000000,local_search,Spitalgasse,without_existing_facility,1,34.02070251742282,17010.35125871141,residential
+3000000,local_search,Stephanstraße,without_existing_facility,2,89.06595891438525,44532.979457192625,residential
+3000000,local_search,Stephanstraße | Wilhelm-Schwinn-Platz,without_existing_facility,1,31.607026700315664,15803.513350157831,residential | service
+3000000,local_search,Textorstraße,without_existing_facility,2,171.19112032312424,85595.56016156211,tertiary
+3000000,local_search,Theaterplatz,without_existing_facility,1,67.03974740682767,33519.87370341383,residential
+3000000,local_search,Theaterstraße,without_existing_facility,9,345.7732092610797,172886.60463053986,tertiary
+3000000,local_search,Theresienstraße,without_existing_facility,2,35.91706840627144,17958.53420313572,residential
+3000000,local_search,Wolfhartsgasse,without_existing_facility,3,139.3139911092743,69656.99555463716,residential
+3000000,local_search,Zeller Straße,without_existing_facility,2,30.953326495946037,15476.66324797302,residential ; tertiary

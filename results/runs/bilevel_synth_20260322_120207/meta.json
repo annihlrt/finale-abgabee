@@ -1,0 +1,12 @@
+{
+  "kind": "grid_arterial",
+  "n_rows": 20,
+  "n_cols": 10,
+  "spacing": 100.0,
+  "arterial_every": 3,
+  "seed": 7,
+  "existing_bike_lane_share_requested": 0.2,
+  "existing_bike_lane_share_realized": 0.22033898305084745,
+  "n_arterial_segments": 295,
+  "n_existing_bike_lane_segments": 65
+}

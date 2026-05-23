@@ -1,0 +1,180 @@
+{
+  "timestamp": "20260502_122926",
+  "network": {
+    "n_nodes": 2310,
+    "n_edges": 5233,
+    "n_upgradeable_segments": 88,
+    "n_upgradeable_edges": 157,
+    "total_upgradeable_length_km": 4.157152856358887,
+    "avg_upgradeable_edge_length_m": 47.014317313452,
+    "avg_upgradeable_edge_cost_eur": 23507.158656726002,
+    "total_upgradeable_budget_eur": 2078576.4281794436,
+    "source": {
+      "kind": "wuerzburg_real",
+      "source": "osmnx",
+      "nodes_path": "notebooks/data/processed/wue_altstadt_nodes.csv",
+      "edges_path": "notebooks/data/processed/wue_altstadt_edges.csv",
+      "n_nodes": 2310,
+      "n_edges": 5233,
+      "n_edges_before_filter": 5274,
+      "n_edges_after_filter": 5274,
+      "n_self_loops_dropped": 0,
+      "exclude_highway_types": [],
+      "cost_per_km_upgrade_eur": 500000.0,
+      "restrict_upgrades_to_arterials": true
+    }
+  },
+  "economic": {
+    "cost_per_km_upgrade_eur": 500000.0,
+    "restrict_upgrades_to_arterials": true
+  },
+  "budget_definition": {
+    "method": "scaled_from_synthetic_intensity",
+    "synthetic_reference_max_km": 14.4,
+    "synthetic_reference_budgets_eur": [
+      0,
+      500000,
+      1500000,
+      3500000,
+      6000000
+    ],
+    "round_to_eur": 50000.0,
+    "budgets_eur": [
+      0,
+      150000,
+      450000,
+      1000000,
+      1750000
+    ],
+    "budgets_km": [
+      0.0,
+      0.3,
+      0.9,
+      2.0,
+      3.5
+    ]
+  },
+  "od": {
+    "n_pairs": 50,
+    "demand_min": 5.0,
+    "demand_max": 30.0,
+    "seed": 42
+  },
+  "prefilter": {
+    "enabled": true,
+    "top_k": 200,
+    "min_flow": 1.0,
+    "n_candidates_before": 88,
+    "n_candidates_after": 69,
+    "top_preview": [
+      {
+        "segment": [
+          54140235,
+          54140260
+        ],
+        "score": 0.14010455887154702,
+        "flow": 105.65895809003064,
+        "cost": 754.1436120355129
+      },
+      {
+        "segment": [
+          116117923,
+          10176640303
+        ],
+        "score": 0.0644015863851834,
+        "flow": 112.45819809344107,
+        "cost": 1746.2022972669172
+      },
+      {
+        "segment": [
+          9767812792,
+          9767812793
+        ],
+        "score": 0.01568869928474794,
+        "flow": 44.6580388198947,
+        "cost": 2846.509962958487
+      },
+      {
+        "segment": [
+          2295226515,
+          9272779702
+        ],
+        "score": 0.012986314234461517,
+        "flow": 27.304489192621133,
+        "cost": 2102.5587937926043
+      },
+      {
+        "segment": [
+          7739893101,
+          7739893114
+        ],
+        "score": 0.011205942513276647,
+        "flow": 55.55436244974193,
+        "cost": 4957.580532286497
+      },
+      {
+        "segment": [
+          9890642452,
+          10176640303
+        ],
+        "score": 0.01096917258591212,
+        "flow": 112.45819809344107,
+        "cost": 10252.204276362001
+      },
+      {
+        "segment": [
+          27411530,
+          50487125
+        ],
+        "score": 0.010900610332807583,
+        "flow": 128.40632060935135,
+        "cost": 11779.736793534088
+      },
+      {
+        "segment": [
+          27353414,
+          2021776218
+        ],
+        "score": 0.010019633452389421,
+        "flow": 27.304489192621133,
+        "cost": 2725.098609880756
+      },
+      {
+        "segment": [
+          116117905,
+          9890642452
+        ],
+        "score": 0.009718360352657496,
+        "flow": 112.45819809344107,
+        "cost": 11571.72547760994
+      },
+      {
+        "segment": [
+          25584351,
+          4840155498
+        ],
+        "score": 0.00970983311746336,
+        "flow": 92.24409446221497,
+        "cost": 9500.070016271633
+      }
+    ]
+  },
+  "budgets": [
+    0,
+    150000,
+    450000,
+    1000000,
+    1750000
+  ],
+  "params": {
+    "alpha": 1.0,
+    "beta": 1.0
+  },
+  "runtime_limit": {
+    "max_minutes": 120.0,
+    "timeout_reached": false,
+    "total_runtime_minutes": 2.1075337290763856,
+    "budgets_completed": 5,
+    "budgets_total": 5
+  }
+}
